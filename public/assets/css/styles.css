@@ -33,5 +33,11 @@
 .use-case-video button:hover{background:#eae2d1}
 .use-case-video button:focus-visible{outline-offset:-5px}
 .use-case-video iframe{display:block;width:100%;height:100%;border:0}
+/* Preserve the logo's proportions and reserve its space before it loads. */
+.wordmark{display:inline-flex;align-items:center;flex-shrink:0}
+.wordmark img{display:block;width:180px;max-width:100%;height:auto}
+footer .wordmark img{width:140px}
+@media(max-width:560px){.site-header{column-gap:12px}.site-header .wordmark img{width:144px}}
+@media(max-width:360px){.site-header .wordmark img{width:128px}}
 @media(max-width:850px){.use-case{gap:28px}}
 @media(max-width:650px){.use-cases{padding-block:40px}.use-case{grid-template-columns:1fr;gap:24px}.use-cases>h2{margin-bottom:24px}.use-case-video{width:100%}}
