@@ -13,3 +13,25 @@
 @media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.service,.service+.service{grid-template-columns:75px minmax(0,1fr);gap:15px}.service h3{font-size:21px}.recognition-grid{gap:35px}}
 @media(max-width:650px){.service-grid,.recognition-grid,.why-intro,.value-grid{grid-template-columns:1fr;gap:24px}.recognition-grid h2{margin-bottom:0}.service,.service+.service{grid-template-columns:75px minmax(0,1fr)}.service p{font-size:17px}.site-header nav{gap:16px;flex-wrap:wrap}.site-header nav a{font-size:13px;min-height:44px}.hero-signature br{display:none}.value-grid{gap:25px}.why,.faq{padding-block:50px}.faq summary{font-size:17px}.portrait-frame{max-width:min(300px,92%)}.hero-actions .button{gap:10px}.recognition{padding-bottom:15px}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}.steps li:last-child{padding-top:22px}.hero-actions .button{font-size:14px}h1{font-size:clamp(30px,10vw,56px)}.hero-signature{font-size:20px}.hero-signature br{display:none}}
+
+/* Compact proof of the work, using the existing paper and ink palette. */
+.use-cases{border-top:1px solid var(--line);padding-block:48px}
+.use-cases>.eyebrow{margin-bottom:14px}
+.use-cases>h2{font-size:clamp(30px,3vw,42px);max-width:850px;margin-bottom:28px}
+.use-case{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px}
+.use-case>*{min-width:0}
+.use-case-story>.eyebrow{font-size:10px;letter-spacing:1.5px;color:var(--muted);margin-bottom:18px}
+.use-case-story h3{font-size:18px;margin-bottom:8px}
+.use-case-story>p:not(.eyebrow){font-size:16px;color:var(--muted);margin-bottom:18px;max-width:580px}
+.use-case-story>p.use-case-closing{color:var(--ink);font-weight:650;margin-bottom:0}
+.use-case-video{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;background:#f3eddf;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.use-case-video-caption{padding:16px}
+.use-case-video-caption svg{display:block;margin:0 auto 14px;color:var(--muted)}
+.use-case-video-caption .eyebrow{font-size:10px;letter-spacing:1.6px;margin-bottom:6px}
+.use-case-video-status{font-size:14px;color:var(--muted);margin:0}
+.use-case-video button{width:100%;height:100%;border:0;background:transparent;color:inherit;cursor:pointer}
+.use-case-video button:hover{background:#eae2d1}
+.use-case-video button:focus-visible{outline-offset:-5px}
+.use-case-video iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:850px){.use-case{gap:28px}}
+@media(max-width:650px){.use-cases{padding-block:40px}.use-case{grid-template-columns:1fr;gap:24px}.use-cases>h2{margin-bottom:24px}.use-case-video{width:100%}}

@@ -53,3 +53,11 @@ On October 9, 2026, the deployed Azure endpoint returned HTTP 200 with `status: 
 The existing Azure Static Web Apps workflow deploys `public/` on pushes to `main`. Repository documentation stays outside the deployed site. No push or publication is performed as part of folder organization.
 
 Before launch, test receipt of a real inquiry and its Reply-To behavior, review final copy, and check deployed metadata.
+
+## Homepage use case
+
+The compact yearbook story is ordinary HTML in `public/index.html`. Reuse the `.use-case` article for future stories; no separate pages or content generation are required.
+
+To enable the demo, set the video container's `data-youtube-url` to a public YouTube watch or share URL. `public/assets/js/use-cases.js` then offers an accessible play button and loads the embedded player only after a click. With no valid URL, the placeholder stays noninteractive and no YouTube request is made. Use synthetic data and caption the published demo.
+
+Deploy `public/` directly as before. There is no production build step or dependency installation.
