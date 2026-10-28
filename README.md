@@ -54,6 +54,10 @@ The existing Azure Static Web Apps workflow deploys `public/` on pushes to `main
 
 Before launch, test receipt of a real inquiry and its Reply-To behavior, review final copy, and check deployed metadata.
 
+## Homepage pricing
+
+Edit the three `.pricing-card` articles in the `#pricing` section of `public/index.html` to update prices, billing details, inclusions, and CTA text. The scope and third-party cost note is directly below the cards. All inquiry links point to the existing `#contact` form. Pricing styles and responsive layouts are grouped under the informational pricing comment in `public/assets/css/styles.css`; no JavaScript or build step is required.
+
 ## Homepage use case
 
 The compact yearbook story is ordinary HTML in `public/index.html`. Reuse the `.use-case` article for future stories; no separate pages or content generation are required.
