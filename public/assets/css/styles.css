@@ -63,3 +63,14 @@ footer .wordmark img{width:140px}
 @media(max-width:360px){.site-header .wordmark img{width:128px}}
 @media(max-width:850px){.use-case{gap:28px}}
 @media(max-width:650px){.use-cases{padding-block:40px}.use-case{grid-template-columns:1fr;gap:24px}.use-cases>h2{margin-bottom:24px}.use-case-video{width:100%}}
+
+
+/* Outcome-first hero: stack phrases in one grid cell to reserve their maximum height. */
+#hero-title{white-space:normal;font-size:clamp(42px,4.6vw,72px);letter-spacing:-.045em;margin-bottom:16px}
+.hero-outcomes{display:grid;margin-top:.12em;color:var(--ink)}
+.hero-outcome{grid-area:1/1;visibility:hidden;opacity:0;align-self:start;text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:.065em;text-underline-offset:.11em;transition:opacity .25s ease}
+.hero-outcome.is-active{visibility:visible;opacity:1}
+.hero-rotation-toggle{border:0;background:none;color:var(--muted);text-decoration:underline;text-underline-offset:3px;padding:0 0 0;min-height:44px;font-size:13px;cursor:pointer;margin:0 0 12px}
+.hero-rotation-toggle[hidden]{display:none}
+@media(max-width:850px){#hero-title{font-size:clamp(42px,7.8vw,68px)}}
+@media(max-width:560px){#hero-title{font-size:clamp(32px,9.2vw,50px)}}
